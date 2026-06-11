@@ -1,0 +1,30 @@
+{
+  "name": "catalog-management-api",
+  "version": "1.0.0",
+  "description": "API academica para gerenciamento de categorias e produtos com Express, TypeScript e Zod.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "zod",
+    "api",
+    "controllers"
+  ],
+  "author": "Darlan Mendes",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
